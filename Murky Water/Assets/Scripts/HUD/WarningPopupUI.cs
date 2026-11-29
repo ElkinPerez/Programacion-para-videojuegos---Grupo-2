@@ -15,6 +15,8 @@ public class WarningPopupUI : MonoBehaviour
     [SerializeField] private GameObject popupContainer;
     [SerializeField] private TextMeshProUGUI warningText;
 
+    [SerializeField] private GameObject predatorWarningSign;
+
     private bool lowEnergyNotified = false;
     private Coroutine hideCoroutine;
 
@@ -42,7 +44,7 @@ public class WarningPopupUI : MonoBehaviour
 
     private void HandleEnergyChanged(float normalizedEnergy)
     {
-        if (balanceConfig == null) return;
+        if (predatorWarningSign != null || balanceConfig == null) return;
 
         float thresholdNormalized = balanceConfig.lowEnergyThreshold / 100f;
 
@@ -61,13 +63,19 @@ public class WarningPopupUI : MonoBehaviour
     {
         if (isDanger)
         {
+            if (predatorWarningSign != null)
+            {
+                ShowPopup();
+                return;
+            }
+
             ShowWarning("¡DEPREDADOR CERCA!");
         }
     }
 
     private void HandleVisionObstructed(float duration, float intensity)
     {
-        if (duration > 0f)
+        if (predatorWarningSign == null && duration > 0f)
         {
             ShowWarning("¡VISIÓN REDUCIDA!");
         }
@@ -82,6 +90,13 @@ public class WarningPopupUI : MonoBehaviour
         }
 
         warningText.text = message;
+        ShowPopup();
+    }
+
+    private void ShowPopup()
+    {
+        if (popupContainer == null) return;
+
         popupContainer.SetActive(true);
 
         if (hideCoroutine != null)
