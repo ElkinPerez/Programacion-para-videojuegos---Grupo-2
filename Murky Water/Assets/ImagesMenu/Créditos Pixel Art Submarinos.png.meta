@@ -1,0 +1,626 @@
+fileFormatVersion: 2
+guid: 50f2ed84ad5d84f31b9733b87101081b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4055329734703268617
+    second: "Cre\u0301ditos Pixel Art Submarinos_0"
+  - first:
+      213: -7419924294560589357
+    second: "Cre\u0301ditos Pixel Art Submarinos_1"
+  - first:
+      213: -3312835721666236364
+    second: "Cre\u0301ditos Pixel Art Submarinos_2"
+  - first:
+      213: 7326904552490887021
+    second: "Cre\u0301ditos Pixel Art Submarinos_3"
+  - first:
+      213: -8662399787295898732
+    second: "Cre\u0301ditos Pixel Art Submarinos_4"
+  - first:
+      213: -5647824185738872488
+    second: "Cre\u0301ditos Pixel Art Submarinos_5"
+  - first:
+      213: -4231382794443934116
+    second: "Cre\u0301ditos Pixel Art Submarinos_6"
+  - first:
+      213: 4479601919564046620
+    second: "Cre\u0301ditos Pixel Art Submarinos_7"
+  - first:
+      213: 3522135787674857008
+    second: "Cre\u0301ditos Pixel Art Submarinos_8"
+  - first:
+      213: 4639268603701196077
+    second: "Cre\u0301ditos Pixel Art Submarinos_9"
+  - first:
+      213: 7722098437245702815
+    second: "Cre\u0301ditos Pixel Art Submarinos_10"
+  - first:
+      213: -5280388975722073848
+    second: "Cre\u0301ditos Pixel Art Submarinos_11"
+  - first:
+      213: 7295920410233905410
+    second: "Cre\u0301ditos Pixel Art Submarinos_12"
+  - first:
+      213: -5139303205162299623
+    second: "Cre\u0301ditos Pixel Art Submarinos_13"
+  - first:
+      213: -8039976030373126755
+    second: "Cre\u0301ditos Pixel Art Submarinos_14"
+  - first:
+      213: 6350949525422900947
+    second: "Cre\u0301ditos Pixel Art Submarinos_15"
+  - first:
+      213: 2434819573357790171
+    second: "Cre\u0301ditos Pixel Art Submarinos_16"
+  - first:
+      213: -2437618622128335278
+    second: "Cre\u0301ditos Pixel Art Submarinos_17"
+  - first:
+      213: -2472257792959792560
+    second: "Cre\u0301ditos Pixel Art Submarinos_18"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Cre\u0301ditos Pixel Art Submarinos_0"
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 999
+        width: 1066
+        height: 420
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 903411c58ec674830800000000000000
+      internalID: 4055329734703268617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cre\u0301ditos Pixel Art Submarinos_1"
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 1095
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d9dc62aa22270990800000000000000
+      internalID: -7419924294560589357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cre\u0301ditos Pixel Art Submarinos_2"
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 1033
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 430fbda96717602d0800000000000000
+      internalID: -3312835721666236364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cre\u0301ditos Pixel Art Submarinos_3"
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 735
+        width: 1022
+        height: 261
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d676962fed46ea560800000000000000
+      internalID: 7326904552490887021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cre\u0301ditos Pixel Art Submarinos_4"
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 551
+        width: 881
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4930fcfe949f8c780800000000000000
+      internalID: -8662399787295898732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cre\u0301ditos Pixel Art Submarinos_5"
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 759
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 859bc2793d5ee91b0800000000000000
+      internalID: -5647824185738872488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cre\u0301ditos Pixel Art Submarinos_6"
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 704
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c56387c64cb1745c0800000000000000
+      internalID: -4231382794443934116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cre\u0301ditos Pixel Art Submarinos_7"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 176
+        width: 98
+        height: 453
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c11e5ce363eba2e30800000000000000
+      internalID: 4479601919564046620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cre\u0301ditos Pixel Art Submarinos_8"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 538
+        width: 21
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03eec0b76d321e030800000000000000
+      internalID: 3522135787674857008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cre\u0301ditos Pixel Art Submarinos_9"
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 393
+        width: 698
+        height: 255
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d257b35173ef16040800000000000000
+      internalID: 4639268603701196077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cre\u0301ditos Pixel Art Submarinos_10"
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 404
+        width: 84
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9211a08d976a2b60800000000000000
+      internalID: 7722098437245702815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cre\u0301ditos Pixel Art Submarinos_11"
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 438
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 801723a043a48b6b0800000000000000
+      internalID: -5280388975722073848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cre\u0301ditos Pixel Art Submarinos_12"
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 430
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 201a38925f0504560800000000000000
+      internalID: 7295920410233905410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cre\u0301ditos Pixel Art Submarinos_13"
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 96
+        width: 145
+        height: 402
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91f464fc6f68da8b0800000000000000
+      internalID: -5139303205162299623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cre\u0301ditos Pixel Art Submarinos_14"
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 263
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9d54f2e5644c6090800000000000000
+      internalID: -8039976030373126755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cre\u0301ditos Pixel Art Submarinos_15"
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 265
+        width: 676
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d68441d1fa132850800000000000000
+      internalID: 6350949525422900947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cre\u0301ditos Pixel Art Submarinos_16"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 55
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd3c82270873ac120800000000000000
+      internalID: 2434819573357790171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cre\u0301ditos Pixel Art Submarinos_17"
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 17
+        width: 833
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 256d92a37c6db2ed0800000000000000
+      internalID: -2437618622128335278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Cre\u0301ditos Pixel Art Submarinos_18"
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 98
+        width: 29
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05ab079c2a6c0bdd0800000000000000
+      internalID: -2472257792959792560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Cre\u0301ditos Pixel Art Submarinos_0": 4055329734703268617
+      "Cre\u0301ditos Pixel Art Submarinos_1": -7419924294560589357
+      "Cre\u0301ditos Pixel Art Submarinos_10": 7722098437245702815
+      "Cre\u0301ditos Pixel Art Submarinos_11": -5280388975722073848
+      "Cre\u0301ditos Pixel Art Submarinos_12": 7295920410233905410
+      "Cre\u0301ditos Pixel Art Submarinos_13": -5139303205162299623
+      "Cre\u0301ditos Pixel Art Submarinos_14": -8039976030373126755
+      "Cre\u0301ditos Pixel Art Submarinos_15": 6350949525422900947
+      "Cre\u0301ditos Pixel Art Submarinos_16": 2434819573357790171
+      "Cre\u0301ditos Pixel Art Submarinos_17": -2437618622128335278
+      "Cre\u0301ditos Pixel Art Submarinos_18": -2472257792959792560
+      "Cre\u0301ditos Pixel Art Submarinos_2": -3312835721666236364
+      "Cre\u0301ditos Pixel Art Submarinos_3": 7326904552490887021
+      "Cre\u0301ditos Pixel Art Submarinos_4": -8662399787295898732
+      "Cre\u0301ditos Pixel Art Submarinos_5": -5647824185738872488
+      "Cre\u0301ditos Pixel Art Submarinos_6": -4231382794443934116
+      "Cre\u0301ditos Pixel Art Submarinos_7": 4479601919564046620
+      "Cre\u0301ditos Pixel Art Submarinos_8": 3522135787674857008
+      "Cre\u0301ditos Pixel Art Submarinos_9": 4639268603701196077
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

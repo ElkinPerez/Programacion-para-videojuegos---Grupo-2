@@ -1,0 +1,4370 @@
+fileFormatVersion: 2
+guid: 02813b344eee54a9caa6c092ab6c5587
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5972316688431253358
+    second: Creado por_ Nombres en pixel art_0
+  - first:
+      213: -908100456187282113
+    second: Creado por_ Nombres en pixel art_1
+  - first:
+      213: 8932840721333562297
+    second: Creado por_ Nombres en pixel art_2
+  - first:
+      213: 4138431107261858339
+    second: Creado por_ Nombres en pixel art_3
+  - first:
+      213: -3272694296261005605
+    second: Creado por_ Nombres en pixel art_4
+  - first:
+      213: -7148834764780553432
+    second: Creado por_ Nombres en pixel art_5
+  - first:
+      213: -3850639140928410116
+    second: Creado por_ Nombres en pixel art_6
+  - first:
+      213: -2266380492415296060
+    second: Creado por_ Nombres en pixel art_7
+  - first:
+      213: 1719595966396253589
+    second: Creado por_ Nombres en pixel art_8
+  - first:
+      213: -6312002701064640213
+    second: Creado por_ Nombres en pixel art_9
+  - first:
+      213: 9101308132538883403
+    second: Creado por_ Nombres en pixel art_10
+  - first:
+      213: -8718642777626231956
+    second: Creado por_ Nombres en pixel art_11
+  - first:
+      213: -2446750853018291363
+    second: Creado por_ Nombres en pixel art_12
+  - first:
+      213: -1698923408615117283
+    second: Creado por_ Nombres en pixel art_13
+  - first:
+      213: -6406390822280635854
+    second: Creado por_ Nombres en pixel art_14
+  - first:
+      213: 3834867337819304597
+    second: Creado por_ Nombres en pixel art_15
+  - first:
+      213: 3302315433487258651
+    second: Creado por_ Nombres en pixel art_16
+  - first:
+      213: 890354690043335321
+    second: Creado por_ Nombres en pixel art_17
+  - first:
+      213: 2814251452334947437
+    second: Creado por_ Nombres en pixel art_18
+  - first:
+      213: 4576363125510294923
+    second: Creado por_ Nombres en pixel art_19
+  - first:
+      213: -7842748483156945703
+    second: Creado por_ Nombres en pixel art_20
+  - first:
+      213: 8397259510132277925
+    second: Creado por_ Nombres en pixel art_21
+  - first:
+      213: -5514404621958191519
+    second: Creado por_ Nombres en pixel art_22
+  - first:
+      213: -6312799279337721075
+    second: Creado por_ Nombres en pixel art_23
+  - first:
+      213: 3841280098899228610
+    second: Creado por_ Nombres en pixel art_24
+  - first:
+      213: -73641775968164911
+    second: Creado por_ Nombres en pixel art_25
+  - first:
+      213: -8243905971613707900
+    second: Creado por_ Nombres en pixel art_26
+  - first:
+      213: 1686018528323822297
+    second: Creado por_ Nombres en pixel art_27
+  - first:
+      213: 3721833022632634960
+    second: Creado por_ Nombres en pixel art_28
+  - first:
+      213: -8060331491032964025
+    second: Creado por_ Nombres en pixel art_29
+  - first:
+      213: -199763871544240378
+    second: Creado por_ Nombres en pixel art_30
+  - first:
+      213: 1739570202818485929
+    second: Creado por_ Nombres en pixel art_31
+  - first:
+      213: -4086571187557131573
+    second: Creado por_ Nombres en pixel art_32
+  - first:
+      213: -5624923301338383054
+    second: Creado por_ Nombres en pixel art_33
+  - first:
+      213: 7328139603415333407
+    second: Creado por_ Nombres en pixel art_34
+  - first:
+      213: 8971941033088537464
+    second: Creado por_ Nombres en pixel art_35
+  - first:
+      213: -2545155670767371434
+    second: Creado por_ Nombres en pixel art_36
+  - first:
+      213: 2943079778846318416
+    second: Creado por_ Nombres en pixel art_37
+  - first:
+      213: 6976469645395224754
+    second: Creado por_ Nombres en pixel art_38
+  - first:
+      213: -5533694273007945873
+    second: Creado por_ Nombres en pixel art_39
+  - first:
+      213: 4988257297489306420
+    second: Creado por_ Nombres en pixel art_40
+  - first:
+      213: -8105360273206409160
+    second: Creado por_ Nombres en pixel art_41
+  - first:
+      213: 3927916653220542530
+    second: Creado por_ Nombres en pixel art_42
+  - first:
+      213: 4134199360024153796
+    second: Creado por_ Nombres en pixel art_43
+  - first:
+      213: 2786680700906432404
+    second: Creado por_ Nombres en pixel art_44
+  - first:
+      213: 2533185608199372371
+    second: Creado por_ Nombres en pixel art_45
+  - first:
+      213: 5193784198534144508
+    second: Creado por_ Nombres en pixel art_46
+  - first:
+      213: -1638878637637062328
+    second: Creado por_ Nombres en pixel art_47
+  - first:
+      213: 1945630645887753882
+    second: Creado por_ Nombres en pixel art_48
+  - first:
+      213: -3721476415390740797
+    second: Creado por_ Nombres en pixel art_49
+  - first:
+      213: -3733388878718426970
+    second: Creado por_ Nombres en pixel art_50
+  - first:
+      213: -4190446512165985825
+    second: Creado por_ Nombres en pixel art_51
+  - first:
+      213: -5785226999882417434
+    second: Creado por_ Nombres en pixel art_52
+  - first:
+      213: 5030870959137633855
+    second: Creado por_ Nombres en pixel art_53
+  - first:
+      213: 2565967430903280720
+    second: Creado por_ Nombres en pixel art_54
+  - first:
+      213: -6065808868357317538
+    second: Creado por_ Nombres en pixel art_55
+  - first:
+      213: -2856468848066038068
+    second: Creado por_ Nombres en pixel art_56
+  - first:
+      213: -148251230243095887
+    second: Creado por_ Nombres en pixel art_57
+  - first:
+      213: 1446702062415658463
+    second: Creado por_ Nombres en pixel art_58
+  - first:
+      213: 5041684184467307048
+    second: Creado por_ Nombres en pixel art_59
+  - first:
+      213: 2214640521880977147
+    second: Creado por_ Nombres en pixel art_60
+  - first:
+      213: -500621445321827200
+    second: Creado por_ Nombres en pixel art_61
+  - first:
+      213: -6896074224004940183
+    second: Creado por_ Nombres en pixel art_62
+  - first:
+      213: -248878807152196969
+    second: Creado por_ Nombres en pixel art_63
+  - first:
+      213: 5414054868735261419
+    second: Creado por_ Nombres en pixel art_64
+  - first:
+      213: -8757921940416802469
+    second: Creado por_ Nombres en pixel art_65
+  - first:
+      213: -7640346299744797851
+    second: Creado por_ Nombres en pixel art_66
+  - first:
+      213: 1261195199519994553
+    second: Creado por_ Nombres en pixel art_67
+  - first:
+      213: 5204933632252250836
+    second: Creado por_ Nombres en pixel art_68
+  - first:
+      213: 1001740394841899002
+    second: Creado por_ Nombres en pixel art_69
+  - first:
+      213: 3023826169314365400
+    second: Creado por_ Nombres en pixel art_70
+  - first:
+      213: -1624845739059668084
+    second: Creado por_ Nombres en pixel art_71
+  - first:
+      213: 5566012695762049722
+    second: Creado por_ Nombres en pixel art_72
+  - first:
+      213: 4277574803188651394
+    second: Creado por_ Nombres en pixel art_73
+  - first:
+      213: -2889563596622241534
+    second: Creado por_ Nombres en pixel art_74
+  - first:
+      213: -1467981956684982316
+    second: Creado por_ Nombres en pixel art_75
+  - first:
+      213: 8020732753424581229
+    second: Creado por_ Nombres en pixel art_76
+  - first:
+      213: 302805650993016502
+    second: Creado por_ Nombres en pixel art_77
+  - first:
+      213: -3731143328625860
+    second: Creado por_ Nombres en pixel art_78
+  - first:
+      213: -431445990496587299
+    second: Creado por_ Nombres en pixel art_79
+  - first:
+      213: -969427357344577846
+    second: Creado por_ Nombres en pixel art_80
+  - first:
+      213: 106581855680274472
+    second: Creado por_ Nombres en pixel art_81
+  - first:
+      213: -8097391509671284616
+    second: Creado por_ Nombres en pixel art_82
+  - first:
+      213: 5210129110290398737
+    second: Creado por_ Nombres en pixel art_83
+  - first:
+      213: 8485448456851705914
+    second: Creado por_ Nombres en pixel art_84
+  - first:
+      213: 7114913301599048497
+    second: Creado por_ Nombres en pixel art_85
+  - first:
+      213: 8444872269490235366
+    second: Creado por_ Nombres en pixel art_86
+  - first:
+      213: -2717933729206747535
+    second: Creado por_ Nombres en pixel art_87
+  - first:
+      213: 6057774086230565899
+    second: Creado por_ Nombres en pixel art_88
+  - first:
+      213: 3486535123181230930
+    second: Creado por_ Nombres en pixel art_89
+  - first:
+      213: -1960758799395861471
+    second: Creado por_ Nombres en pixel art_90
+  - first:
+      213: -3393000863867451186
+    second: Creado por_ Nombres en pixel art_91
+  - first:
+      213: 4988696667276115347
+    second: Creado por_ Nombres en pixel art_92
+  - first:
+      213: -698006879323428212
+    second: Creado por_ Nombres en pixel art_93
+  - first:
+      213: 4133746163832779124
+    second: Creado por_ Nombres en pixel art_94
+  - first:
+      213: 4753200434816769488
+    second: Creado por_ Nombres en pixel art_95
+  - first:
+      213: 203187744709113750
+    second: Creado por_ Nombres en pixel art_96
+  - first:
+      213: 3993093963451433335
+    second: Creado por_ Nombres en pixel art_97
+  - first:
+      213: 1682728166013704449
+    second: Creado por_ Nombres en pixel art_98
+  - first:
+      213: 4685694102432262844
+    second: Creado por_ Nombres en pixel art_99
+  - first:
+      213: 6744224218213293925
+    second: Creado por_ Nombres en pixel art_100
+  - first:
+      213: -1372023845662340122
+    second: Creado por_ Nombres en pixel art_101
+  - first:
+      213: 8125634023710267278
+    second: Creado por_ Nombres en pixel art_102
+  - first:
+      213: 2360697282315500830
+    second: Creado por_ Nombres en pixel art_103
+  - first:
+      213: -8021355189924729215
+    second: Creado por_ Nombres en pixel art_104
+  - first:
+      213: -5978601006712514688
+    second: Creado por_ Nombres en pixel art_105
+  - first:
+      213: -6789237602053032896
+    second: Creado por_ Nombres en pixel art_106
+  - first:
+      213: -3054867260964957940
+    second: Creado por_ Nombres en pixel art_107
+  - first:
+      213: 3720115824715802956
+    second: Creado por_ Nombres en pixel art_108
+  - first:
+      213: 8633656600693570323
+    second: Creado por_ Nombres en pixel art_109
+  - first:
+      213: -4226290112457299550
+    second: Creado por_ Nombres en pixel art_110
+  - first:
+      213: -4602986794661787782
+    second: Creado por_ Nombres en pixel art_111
+  - first:
+      213: 1823856732983949099
+    second: Creado por_ Nombres en pixel art_112
+  - first:
+      213: -3652720241578717485
+    second: Creado por_ Nombres en pixel art_113
+  - first:
+      213: -6036270333401085042
+    second: Creado por_ Nombres en pixel art_114
+  - first:
+      213: -9137985530112336553
+    second: Creado por_ Nombres en pixel art_115
+  - first:
+      213: -198304626559445478
+    second: Creado por_ Nombres en pixel art_116
+  - first:
+      213: -7066979186740947035
+    second: Creado por_ Nombres en pixel art_117
+  - first:
+      213: -7088331051796734462
+    second: Creado por_ Nombres en pixel art_118
+  - first:
+      213: -7224928454646308462
+    second: Creado por_ Nombres en pixel art_119
+  - first:
+      213: 3092071561718676799
+    second: Creado por_ Nombres en pixel art_120
+  - first:
+      213: -1190424303561760439
+    second: Creado por_ Nombres en pixel art_121
+  - first:
+      213: -2014319795611485043
+    second: Creado por_ Nombres en pixel art_122
+  - first:
+      213: 3207900711822095064
+    second: Creado por_ Nombres en pixel art_123
+  - first:
+      213: 8367022476893757140
+    second: Creado por_ Nombres en pixel art_124
+  - first:
+      213: -3941093407815716665
+    second: Creado por_ Nombres en pixel art_125
+  - first:
+      213: -1720446024138626177
+    second: Creado por_ Nombres en pixel art_126
+  - first:
+      213: 2236262331792181918
+    second: Creado por_ Nombres en pixel art_127
+  - first:
+      213: -2473790943091545397
+    second: Creado por_ Nombres en pixel art_128
+  - first:
+      213: -7081937223383572763
+    second: Creado por_ Nombres en pixel art_129
+  - first:
+      213: 1313497718063728269
+    second: Creado por_ Nombres en pixel art_130
+  - first:
+      213: 674400247549858025
+    second: Creado por_ Nombres en pixel art_131
+  - first:
+      213: 2054924592115815387
+    second: Creado por_ Nombres en pixel art_132
+  - first:
+      213: -3841148702907943253
+    second: Creado por_ Nombres en pixel art_133
+  - first:
+      213: 867277609220422489
+    second: Creado por_ Nombres en pixel art_134
+  - first:
+      213: 6772340003786069383
+    second: Creado por_ Nombres en pixel art_135
+  - first:
+      213: 1610452508186147322
+    second: Creado por_ Nombres en pixel art_136
+  - first:
+      213: -716206079520615403
+    second: Creado por_ Nombres en pixel art_137
+  - first:
+      213: -5448592533617385818
+    second: Creado por_ Nombres en pixel art_138
+  - first:
+      213: 712347400711153628
+    second: Creado por_ Nombres en pixel art_139
+  - first:
+      213: 7511619034767149724
+    second: Creado por_ Nombres en pixel art_140
+  - first:
+      213: 5889688877530515335
+    second: Creado por_ Nombres en pixel art_141
+  - first:
+      213: -9002124386000387079
+    second: Creado por_ Nombres en pixel art_142
+  - first:
+      213: -5391738756111347355
+    second: Creado por_ Nombres en pixel art_143
+  - first:
+      213: 3673380720017701802
+    second: Creado por_ Nombres en pixel art_144
+  - first:
+      213: -8078635877705048229
+    second: Creado por_ Nombres en pixel art_145
+  - first:
+      213: -2340271699176390210
+    second: Creado por_ Nombres en pixel art_146
+  - first:
+      213: 2057890887051472768
+    second: Creado por_ Nombres en pixel art_147
+  - first:
+      213: 6913133215731286383
+    second: Creado por_ Nombres en pixel art_148
+  - first:
+      213: 4238907170553940628
+    second: Creado por_ Nombres en pixel art_149
+  - first:
+      213: 800722128795802986
+    second: Creado por_ Nombres en pixel art_150
+  - first:
+      213: 2170547263756550084
+    second: Creado por_ Nombres en pixel art_151
+  - first:
+      213: 4039160875246260730
+    second: Creado por_ Nombres en pixel art_152
+  - first:
+      213: -4705495119322731794
+    second: Creado por_ Nombres en pixel art_153
+  - first:
+      213: 2849436457781573260
+    second: Creado por_ Nombres en pixel art_154
+  - first:
+      213: 3743375503954952851
+    second: Creado por_ Nombres en pixel art_155
+  - first:
+      213: -5768016058055200725
+    second: Creado por_ Nombres en pixel art_156
+  - first:
+      213: 3321010183890644515
+    second: Creado por_ Nombres en pixel art_157
+  - first:
+      213: -8804939549509304694
+    second: Creado por_ Nombres en pixel art_158
+  - first:
+      213: -927829165764574453
+    second: Creado por_ Nombres en pixel art_159
+  - first:
+      213: 7010730145062795018
+    second: Creado por_ Nombres en pixel art_160
+  - first:
+      213: -2087026513564609343
+    second: Creado por_ Nombres en pixel art_161
+  - first:
+      213: -7167049950139357917
+    second: Creado por_ Nombres en pixel art_162
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_0
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1155
+        width: 213
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 298fae35d911e1da0800000000000000
+      internalID: -5972316688431253358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_1
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 1252
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3d36984277c563f0800000000000000
+      internalID: -908100456187282113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_2
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1271
+        width: 17
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bb2b3ece43d7fb70800000000000000
+      internalID: 8932840721333562297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_3
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 1248
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32205cb6a29ae6930800000000000000
+      internalID: 4138431107261858339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_4
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 1242
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bde6ae480ed0592d0800000000000000
+      internalID: -3272694296261005605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_5
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 1243
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82bba4758ac3acc90800000000000000
+      internalID: -7148834764780553432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_6
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 1236
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfd2fb65a18cf8ac0800000000000000
+      internalID: -3850639140928410116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_7
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 1224
+        width: 43
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cd16bf23f23c80e0800000000000000
+      internalID: -2266380492415296060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_8
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 1169
+        width: 33
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5954e3eab6b3dd710800000000000000
+      internalID: 1719595966396253589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_9
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 1170
+        width: 113
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b296cbd5cf24768a0800000000000000
+      internalID: -6312002701064640213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_10
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 1198
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4d9a5796875e4e70800000000000000
+      internalID: 9101308132538883403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_11
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 1258
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6b301c4698210780800000000000000
+      internalID: -8718642777626231956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_12
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 1214
+        width: 37
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d53f5f700156b0ed0800000000000000
+      internalID: -2446750853018291363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_13
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 1277
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1e66e049263c68e0800000000000000
+      internalID: -1698923408615117283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_14
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 1266
+        width: 38
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23ad3a95d7de717a0800000000000000
+      internalID: -6406390822280635854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_15
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 1180
+        width: 12
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 592b777968f283530800000000000000
+      internalID: 3834867337819304597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_16
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 1228
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b145c4de36e24dd20800000000000000
+      internalID: 3302315433487258651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_17
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 1232
+        width: 28
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 992d2209fdc2b5c00800000000000000
+      internalID: 890354690043335321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_18
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 1271
+        width: 26
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6c3d0d09ca3e0720800000000000000
+      internalID: 2814251452334947437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_19
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 1196
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8dcc3b1402828f30800000000000000
+      internalID: 4576363125510294923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_20
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 1247
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d452b6aec5f82390800000000000000
+      internalID: -7842748483156945703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_21
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 1230
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a2843ca80f098470800000000000000
+      internalID: 8397259510132277925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_22
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1264
+        width: 56
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 166e8608636e873b0800000000000000
+      internalID: -5514404621958191519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_23
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 1194
+        width: 18
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d03bbb8808e6468a0800000000000000
+      internalID: -6312799279337721075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_24
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 1165
+        width: 98
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c77aa1e5e7fe4530800000000000000
+      internalID: 3841280098899228610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_25
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 1256
+        width: 10
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d3e9c6e13f5afef0800000000000000
+      internalID: -73641775968164911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_26
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 1277
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4815e386233c79d80800000000000000
+      internalID: -8243905971613707900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_27
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 1291
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d2e7792be0f56710800000000000000
+      internalID: 1686018528323822297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_28
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 1244
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05a265b3a6b96a330800000000000000
+      internalID: 3721833022632634960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_29
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 1293
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 744e511e633f32090800000000000000
+      internalID: -8060331491032964025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_30
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 1198
+        width: 79
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60716a531db4a3df0800000000000000
+      internalID: -199763871544240378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_31
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 1246
+        width: 53
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae99d002e1342810800000000000000
+      internalID: 1739570202818485929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_32
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 1151
+        width: 125
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bca9f4018259947c0800000000000000
+      internalID: -4086571187557131573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_33
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 1252
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23d78ee3f0240f1b0800000000000000
+      internalID: -5624923301338383054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_34
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 1208
+        width: 89
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1afa06a428c2b560800000000000000
+      internalID: 7328139603415333407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_35
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 1180
+        width: 41
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8735efe85dcb28c70800000000000000
+      internalID: 8971941033088537464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_36
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 1165
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65bf6d9f66acdacd0800000000000000
+      internalID: -2545155670767371434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_37
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 951
+        width: 681
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05f15cb377be7d820800000000000000
+      internalID: 2943079778846318416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_38
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 965
+        width: 6
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b8e318fd2661d060800000000000000
+      internalID: 6976469645395224754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_39
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 951
+        width: 388
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f677fb1a06e5433b0800000000000000
+      internalID: -5533694273007945873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_40
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 660
+        width: 1118
+        height: 294
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 433a9194599d93540800000000000000
+      internalID: 4988257297489306420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_41
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 808
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83808fa86c9f38f80800000000000000
+      internalID: -8105360273206409160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_42
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 806
+        width: 37
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2483d869263c28630800000000000000
+      internalID: 3927916653220542530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_43
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 818
+        width: 35
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ce03ecf960af5930800000000000000
+      internalID: 4134199360024153796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_44
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 791
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 497e6ff35574ca620800000000000000
+      internalID: 2786680700906432404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_45
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 706
+        width: 212
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35efad6a3eea72320800000000000000
+      internalID: 2533185608199372371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_46
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 802
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf12aa1f537041840800000000000000
+      internalID: 5193784198534144508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_47
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 799
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 841baadef888149e0800000000000000
+      internalID: -1638878637637062328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_48
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 790
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9ed04893c4400b10800000000000000
+      internalID: 1945630645887753882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_49
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 791
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ce04acdae8aa5cc0800000000000000
+      internalID: -3721476415390740797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_50
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 688
+        width: 126
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a0289b5896503cc0800000000000000
+      internalID: -3733388878718426970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_51
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 709
+        width: 69
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd16210691b88d5c0800000000000000
+      internalID: -4190446512165985825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_52
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 707
+        width: 270
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea720fe1beb6bfa0800000000000000
+      internalID: -5785226999882417434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_53
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 708
+        width: 94
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f363a3e8b7e31d540800000000000000
+      internalID: 5030870959137633855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_54
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 709
+        width: 127
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 054363888c52c9320800000000000000
+      internalID: 2565967430903280720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_55
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 707
+        width: 150
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5cd526e8fae1dba0800000000000000
+      internalID: -6065808868357317538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_56
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 678
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc6fd0787b8cb58d0800000000000000
+      internalID: -2856468848066038068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_57
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 679
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ba78d3aa4e41fdf0800000000000000
+      internalID: -148251230243095887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_58
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 586
+        width: 249
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdd3c1e5cd7b31410800000000000000
+      internalID: 1446702062415658463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_59
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 605
+        width: 33
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82af0e4cd09a7f540800000000000000
+      internalID: 5041684184467307048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_60
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 583
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfeb6eb22dbfbbe10800000000000000
+      internalID: 2214640521880977147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_61
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 569
+        width: 226
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08c56a8a27f6d09f0800000000000000
+      internalID: -500621445321827200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_62
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 593
+        width: 51
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96e357db7093c40a0800000000000000
+      internalID: -6896074224004940183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_63
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 563
+        width: 221
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79202932b0ecb8cf0800000000000000
+      internalID: -248878807152196969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_64
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 589
+        width: 128
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bea707dd736922b40800000000000000
+      internalID: 5414054868735261419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_65
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 570
+        width: 128
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b515bda856c957680800000000000000
+      internalID: -8757921940416802469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_66
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 605
+        width: 39
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56bbdba458908f590800000000000000
+      internalID: -7640346299744797851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_67
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 587
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b231d31a5aa08110800000000000000
+      internalID: 1261195199519994553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_68
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 568
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4da01e5cf83ab3840800000000000000
+      internalID: 5204933632252250836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_69
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 567
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afff5b7e495e6ed00800000000000000
+      internalID: 1001740394841899002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_70
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 571
+        width: 23
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8df438c41e9c6f920800000000000000
+      internalID: 3023826169314365400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_71
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 557
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8b9a8cb8636379e0800000000000000
+      internalID: -1624845739059668084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_72
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 571
+        width: 21
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba163a8e037e3d40800000000000000
+      internalID: 5566012695762049722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_73
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 480
+        width: 302
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2859834be9ffc5b30800000000000000
+      internalID: 4277574803188651394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_74
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 559
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2016e6be73536e7d0800000000000000
+      internalID: -2889563596622241534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_75
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 481
+        width: 231
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d7db17203ea0abe0800000000000000
+      internalID: -1467981956684982316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_76
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 543
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d62863e81fd5f4f60800000000000000
+      internalID: 8020732753424581229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_77
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 482
+        width: 40
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6be6b6f9228c33400800000000000000
+      internalID: 302805650993016502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_78
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 480
+        width: 179
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3b8a4f7b8eb2fff0800000000000000
+      internalID: -3731143328625860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_79
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 482
+        width: 85
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd13fa45822330af0800000000000000
+      internalID: -431445990496587299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_80
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 480
+        width: 275
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac64ee964f6eb82f0800000000000000
+      internalID: -969427357344577846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_81
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 328
+        width: 177
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 820235f02a7aa7100800000000000000
+      internalID: 106581855680274472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_82
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 370
+        width: 285
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87077c2e25940af80800000000000000
+      internalID: -8097391509671284616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_83
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 452
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11ef7c442d81e4840800000000000000
+      internalID: 5210129110290398737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_84
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 332
+        width: 586
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a305886e96e52c570800000000000000
+      internalID: 8485448456851705914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_85
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 375
+        width: 31
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 133538d83ff3db260800000000000000
+      internalID: 7114913301599048497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_86
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 369
+        width: 43
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e723841696323570800000000000000
+      internalID: 8444872269490235366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_87
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 330
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17e349b6ca5f74ad0800000000000000
+      internalID: -2717933729206747535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_88
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 322
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b04e65b9f69811450800000000000000
+      internalID: 6057774086230565899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_89
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 257
+        width: 144
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25bd32ad839a26030800000000000000
+      internalID: 3486535123181230930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_90
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 255
+        width: 42
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12cc9cfa24cf9c4e0800000000000000
+      internalID: -1960758799395861471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_91
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 258
+        width: 166
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec84692f0b3a9e0d0800000000000000
+      internalID: -3393000863867451186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_92
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 255
+        width: 237
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39dfa2900396b3540800000000000000
+      internalID: 4988696667276115347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_93
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 32
+        width: 373
+        height: 304
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8ae523017e2056f0800000000000000
+      internalID: -698006879323428212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_94
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 322
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 471f2e60c340e5930800000000000000
+      internalID: 4133746163832779124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_95
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 203
+        width: 119
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dd5c77ac92c6f140800000000000000
+      internalID: 4753200434816769488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_96
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 273
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69779126d2ed1d200800000000000000
+      internalID: 203187744709113750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_97
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 259
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 771874eadc15a6730800000000000000
+      internalID: 3993093963451433335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_98
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 260
+        width: 48
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1099accf9504a5710800000000000000
+      internalID: 1682728166013704449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_99
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 197
+        width: 31
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cba2e95d5fde60140800000000000000
+      internalID: 4685694102432262844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_100
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 217
+        width: 27
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56f903ca13c489d50800000000000000
+      internalID: 6744224218213293925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_101
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 229
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eb4ee7e49795fce0800000000000000
+      internalID: -1372023845662340122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_102
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 199
+        width: 41
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e871416d71d04c070800000000000000
+      internalID: 8125634023710267278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_103
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 225
+        width: 41
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1d35a6bba1e2c020800000000000000
+      internalID: 2360697282315500830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_104
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 119
+        width: 87
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18eec4724fb6ea090800000000000000
+      internalID: -8021355189924729215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_105
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 167
+        width: 86
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0879b157f0eb70da0800000000000000
+      internalID: -5978601006712514688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_106
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 229
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04477e13f58c7c1a0800000000000000
+      internalID: -6789237602053032896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_107
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 163
+        width: 78
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c01963a596eea95d0800000000000000
+      internalID: -3054867260964957940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_108
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 229
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c49ae7fe1a180a330800000000000000
+      internalID: 3720115824715802956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_109
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 229
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31bfb0d6fe8e0d770800000000000000
+      internalID: 8633656600693570323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_110
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 183
+        width: 41
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a9ac39d8833955c0800000000000000
+      internalID: -4226290112457299550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_111
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 175
+        width: 41
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a77ce5ed5e7ee10c0800000000000000
+      internalID: -4602986794661787782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_112
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 229
+        width: 65
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2776b21904af4910800000000000000
+      internalID: 1823856732983949099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_113
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 217
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3de42d01b4eee4dc0800000000000000
+      internalID: -3652720241578717485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_114
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 203
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8b46610d1cda3ca0800000000000000
+      internalID: -6036270333401085042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_115
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 229
+        width: 61
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75d9ef2539a5f2180800000000000000
+      internalID: -9137985530112336553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_116
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 174
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a169b982efa7f3df0800000000000000
+      internalID: -198304626559445478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_117
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 179
+        width: 27
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a71a334fdb0ded90800000000000000
+      internalID: -7066979186740947035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_118
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 193
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20ed847c67031ad90800000000000000
+      internalID: -7088331051796734462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_119
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 193
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 291e13d89d5ebbb90800000000000000
+      internalID: -7224928454646308462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_120
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 209
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3d3450f3be39ea20800000000000000
+      internalID: 3092071561718676799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_121
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 181
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 941a53e2763ca7fe0800000000000000
+      internalID: -1190424303561760439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_122
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 177
+        width: 40
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8c3a8671d2bb04e0800000000000000
+      internalID: -2014319795611485043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_123
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 163
+        width: 31
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d2f0e283b0c48c20800000000000000
+      internalID: 3207900711822095064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_124
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 203
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4de16f2cc92ad1470800000000000000
+      internalID: 8367022476893757140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_125
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 197
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c0b2882d6c6e49c0800000000000000
+      internalID: -3941093407815716665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_126
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 177
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7bebf3d47fbf18e0800000000000000
+      internalID: -1720446024138626177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_127
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 158
+        width: 59
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9a4f071ebcc80f10800000000000000
+      internalID: 2236262331792181918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_128
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 171
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bca23747e345badd0800000000000000
+      internalID: -2473790943091545397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_129
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 175
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ee1b96fd97e7bd90800000000000000
+      internalID: -7081937223383572763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_130
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 177
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d868972273b7a3210800000000000000
+      internalID: 1313497718063728269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_131
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 161
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e015a7b373fb5900800000000000000
+      internalID: 674400247549858025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_132
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 193
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd31741770f848c10800000000000000
+      internalID: 2054924592115815387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_133
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 177
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba638b12b9f71bac0800000000000000
+      internalID: -3841148702907943253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_134
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 178
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95bbb3bf360390c00800000000000000
+      internalID: 867277609220422489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_135
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 167
+        width: 31
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78516df1a5f2cfd50800000000000000
+      internalID: 6772340003786069383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_136
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 128
+        width: 53
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af9721e060a795610800000000000000
+      internalID: 1610452508186147322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_137
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 120
+        width: 50
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 514d2348d568f06f0800000000000000
+      internalID: -716206079520615403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_138
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 118
+        width: 34
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aed3e365f5b264b0800000000000000
+      internalID: -5448592533617385818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_139
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 159
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd7af00df24c2e900800000000000000
+      internalID: 712347400711153628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_140
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 75
+        width: 97
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9acb5fb6b1ae3860800000000000000
+      internalID: 7511619034767149724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_141
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 146
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78786c644d06cb150800000000000000
+      internalID: 5889688877530515335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_142
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 149
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f3c094f097021380800000000000000
+      internalID: -9002124386000387079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_143
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 225
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 561d6400b22bc25b0800000000000000
+      internalID: -5391738756111347355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_144
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 134
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aab7c6d6d487af230800000000000000
+      internalID: 3673380720017701802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_145
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 117
+        width: 41
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5f1aafb87be2ef80800000000000000
+      internalID: -8078635877705048229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_146
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 132
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb101b4f94fa58fd0800000000000000
+      internalID: -2340271699176390210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_147
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 114
+        width: 64
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08f673dcbd81f8c10800000000000000
+      internalID: 2057890887051472768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_148
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 112
+        width: 48
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f610e98480260ff50800000000000000
+      internalID: 6913133215731286383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_149
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 118
+        width: 57
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49a49b8ec9f93da30800000000000000
+      internalID: 4238907170553940628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_150
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 112
+        width: 41
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6d1ba2a88cbc1b00800000000000000
+      internalID: 800722128795802986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_151
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 144
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cfb7608c355f1e10800000000000000
+      internalID: 2170547263756550084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_152
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 114
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af195b76a6bfd0830800000000000000
+      internalID: 4039160875246260730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_153
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 31
+        width: 39
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eea2f68ae19b2beb0800000000000000
+      internalID: -4705495119322731794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_154
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 118
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c863e148c5b3b8720800000000000000
+      internalID: 2849436457781573260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_155
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 112
+        width: 31
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3924226003423f330800000000000000
+      internalID: 3743375503954952851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_156
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 117
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b20fed894f3e3ffa0800000000000000
+      internalID: -5768016058055200725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_157
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 130
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32ea142ba29961e20800000000000000
+      internalID: 3321010183890644515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_158
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 116
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8eb5ba51229ec580800000000000000
+      internalID: -8804939549509304694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_159
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 114
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b030b522a40bf13f0800000000000000
+      internalID: -927829165764574453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_160
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 103
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0737982ced1b4160800000000000000
+      internalID: 7010730145062795018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_161
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 111
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c4d82681746903e0800000000000000
+      internalID: -2087026513564609343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Creado por_ Nombres en pixel art_162
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 87
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32566720b06898c90800000000000000
+      internalID: -7167049950139357917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Creado por_ Nombres en pixel art_0: -5972316688431253358
+      Creado por_ Nombres en pixel art_1: -908100456187282113
+      Creado por_ Nombres en pixel art_10: 9101308132538883403
+      Creado por_ Nombres en pixel art_100: 6744224218213293925
+      Creado por_ Nombres en pixel art_101: -1372023845662340122
+      Creado por_ Nombres en pixel art_102: 8125634023710267278
+      Creado por_ Nombres en pixel art_103: 2360697282315500830
+      Creado por_ Nombres en pixel art_104: -8021355189924729215
+      Creado por_ Nombres en pixel art_105: -5978601006712514688
+      Creado por_ Nombres en pixel art_106: -6789237602053032896
+      Creado por_ Nombres en pixel art_107: -3054867260964957940
+      Creado por_ Nombres en pixel art_108: 3720115824715802956
+      Creado por_ Nombres en pixel art_109: 8633656600693570323
+      Creado por_ Nombres en pixel art_11: -8718642777626231956
+      Creado por_ Nombres en pixel art_110: -4226290112457299550
+      Creado por_ Nombres en pixel art_111: -4602986794661787782
+      Creado por_ Nombres en pixel art_112: 1823856732983949099
+      Creado por_ Nombres en pixel art_113: -3652720241578717485
+      Creado por_ Nombres en pixel art_114: -6036270333401085042
+      Creado por_ Nombres en pixel art_115: -9137985530112336553
+      Creado por_ Nombres en pixel art_116: -198304626559445478
+      Creado por_ Nombres en pixel art_117: -7066979186740947035
+      Creado por_ Nombres en pixel art_118: -7088331051796734462
+      Creado por_ Nombres en pixel art_119: -7224928454646308462
+      Creado por_ Nombres en pixel art_12: -2446750853018291363
+      Creado por_ Nombres en pixel art_120: 3092071561718676799
+      Creado por_ Nombres en pixel art_121: -1190424303561760439
+      Creado por_ Nombres en pixel art_122: -2014319795611485043
+      Creado por_ Nombres en pixel art_123: 3207900711822095064
+      Creado por_ Nombres en pixel art_124: 8367022476893757140
+      Creado por_ Nombres en pixel art_125: -3941093407815716665
+      Creado por_ Nombres en pixel art_126: -1720446024138626177
+      Creado por_ Nombres en pixel art_127: 2236262331792181918
+      Creado por_ Nombres en pixel art_128: -2473790943091545397
+      Creado por_ Nombres en pixel art_129: -7081937223383572763
+      Creado por_ Nombres en pixel art_13: -1698923408615117283
+      Creado por_ Nombres en pixel art_130: 1313497718063728269
+      Creado por_ Nombres en pixel art_131: 674400247549858025
+      Creado por_ Nombres en pixel art_132: 2054924592115815387
+      Creado por_ Nombres en pixel art_133: -3841148702907943253
+      Creado por_ Nombres en pixel art_134: 867277609220422489
+      Creado por_ Nombres en pixel art_135: 6772340003786069383
+      Creado por_ Nombres en pixel art_136: 1610452508186147322
+      Creado por_ Nombres en pixel art_137: -716206079520615403
+      Creado por_ Nombres en pixel art_138: -5448592533617385818
+      Creado por_ Nombres en pixel art_139: 712347400711153628
+      Creado por_ Nombres en pixel art_14: -6406390822280635854
+      Creado por_ Nombres en pixel art_140: 7511619034767149724
+      Creado por_ Nombres en pixel art_141: 5889688877530515335
+      Creado por_ Nombres en pixel art_142: -9002124386000387079
+      Creado por_ Nombres en pixel art_143: -5391738756111347355
+      Creado por_ Nombres en pixel art_144: 3673380720017701802
+      Creado por_ Nombres en pixel art_145: -8078635877705048229
+      Creado por_ Nombres en pixel art_146: -2340271699176390210
+      Creado por_ Nombres en pixel art_147: 2057890887051472768
+      Creado por_ Nombres en pixel art_148: 6913133215731286383
+      Creado por_ Nombres en pixel art_149: 4238907170553940628
+      Creado por_ Nombres en pixel art_15: 3834867337819304597
+      Creado por_ Nombres en pixel art_150: 800722128795802986
+      Creado por_ Nombres en pixel art_151: 2170547263756550084
+      Creado por_ Nombres en pixel art_152: 4039160875246260730
+      Creado por_ Nombres en pixel art_153: -4705495119322731794
+      Creado por_ Nombres en pixel art_154: 2849436457781573260
+      Creado por_ Nombres en pixel art_155: 3743375503954952851
+      Creado por_ Nombres en pixel art_156: -5768016058055200725
+      Creado por_ Nombres en pixel art_157: 3321010183890644515
+      Creado por_ Nombres en pixel art_158: -8804939549509304694
+      Creado por_ Nombres en pixel art_159: -927829165764574453
+      Creado por_ Nombres en pixel art_16: 3302315433487258651
+      Creado por_ Nombres en pixel art_160: 7010730145062795018
+      Creado por_ Nombres en pixel art_161: -2087026513564609343
+      Creado por_ Nombres en pixel art_162: -7167049950139357917
+      Creado por_ Nombres en pixel art_17: 890354690043335321
+      Creado por_ Nombres en pixel art_18: 2814251452334947437
+      Creado por_ Nombres en pixel art_19: 4576363125510294923
+      Creado por_ Nombres en pixel art_2: 8932840721333562297
+      Creado por_ Nombres en pixel art_20: -7842748483156945703
+      Creado por_ Nombres en pixel art_21: 8397259510132277925
+      Creado por_ Nombres en pixel art_22: -5514404621958191519
+      Creado por_ Nombres en pixel art_23: -6312799279337721075
+      Creado por_ Nombres en pixel art_24: 3841280098899228610
+      Creado por_ Nombres en pixel art_25: -73641775968164911
+      Creado por_ Nombres en pixel art_26: -8243905971613707900
+      Creado por_ Nombres en pixel art_27: 1686018528323822297
+      Creado por_ Nombres en pixel art_28: 3721833022632634960
+      Creado por_ Nombres en pixel art_29: -8060331491032964025
+      Creado por_ Nombres en pixel art_3: 4138431107261858339
+      Creado por_ Nombres en pixel art_30: -199763871544240378
+      Creado por_ Nombres en pixel art_31: 1739570202818485929
+      Creado por_ Nombres en pixel art_32: -4086571187557131573
+      Creado por_ Nombres en pixel art_33: -5624923301338383054
+      Creado por_ Nombres en pixel art_34: 7328139603415333407
+      Creado por_ Nombres en pixel art_35: 8971941033088537464
+      Creado por_ Nombres en pixel art_36: -2545155670767371434
+      Creado por_ Nombres en pixel art_37: 2943079778846318416
+      Creado por_ Nombres en pixel art_38: 6976469645395224754
+      Creado por_ Nombres en pixel art_39: -5533694273007945873
+      Creado por_ Nombres en pixel art_4: -3272694296261005605
+      Creado por_ Nombres en pixel art_40: 4988257297489306420
+      Creado por_ Nombres en pixel art_41: -8105360273206409160
+      Creado por_ Nombres en pixel art_42: 3927916653220542530
+      Creado por_ Nombres en pixel art_43: 4134199360024153796
+      Creado por_ Nombres en pixel art_44: 2786680700906432404
+      Creado por_ Nombres en pixel art_45: 2533185608199372371
+      Creado por_ Nombres en pixel art_46: 5193784198534144508
+      Creado por_ Nombres en pixel art_47: -1638878637637062328
+      Creado por_ Nombres en pixel art_48: 1945630645887753882
+      Creado por_ Nombres en pixel art_49: -3721476415390740797
+      Creado por_ Nombres en pixel art_5: -7148834764780553432
+      Creado por_ Nombres en pixel art_50: -3733388878718426970
+      Creado por_ Nombres en pixel art_51: -4190446512165985825
+      Creado por_ Nombres en pixel art_52: -5785226999882417434
+      Creado por_ Nombres en pixel art_53: 5030870959137633855
+      Creado por_ Nombres en pixel art_54: 2565967430903280720
+      Creado por_ Nombres en pixel art_55: -6065808868357317538
+      Creado por_ Nombres en pixel art_56: -2856468848066038068
+      Creado por_ Nombres en pixel art_57: -148251230243095887
+      Creado por_ Nombres en pixel art_58: 1446702062415658463
+      Creado por_ Nombres en pixel art_59: 5041684184467307048
+      Creado por_ Nombres en pixel art_6: -3850639140928410116
+      Creado por_ Nombres en pixel art_60: 2214640521880977147
+      Creado por_ Nombres en pixel art_61: -500621445321827200
+      Creado por_ Nombres en pixel art_62: -6896074224004940183
+      Creado por_ Nombres en pixel art_63: -248878807152196969
+      Creado por_ Nombres en pixel art_64: 5414054868735261419
+      Creado por_ Nombres en pixel art_65: -8757921940416802469
+      Creado por_ Nombres en pixel art_66: -7640346299744797851
+      Creado por_ Nombres en pixel art_67: 1261195199519994553
+      Creado por_ Nombres en pixel art_68: 5204933632252250836
+      Creado por_ Nombres en pixel art_69: 1001740394841899002
+      Creado por_ Nombres en pixel art_7: -2266380492415296060
+      Creado por_ Nombres en pixel art_70: 3023826169314365400
+      Creado por_ Nombres en pixel art_71: -1624845739059668084
+      Creado por_ Nombres en pixel art_72: 5566012695762049722
+      Creado por_ Nombres en pixel art_73: 4277574803188651394
+      Creado por_ Nombres en pixel art_74: -2889563596622241534
+      Creado por_ Nombres en pixel art_75: -1467981956684982316
+      Creado por_ Nombres en pixel art_76: 8020732753424581229
+      Creado por_ Nombres en pixel art_77: 302805650993016502
+      Creado por_ Nombres en pixel art_78: -3731143328625860
+      Creado por_ Nombres en pixel art_79: -431445990496587299
+      Creado por_ Nombres en pixel art_8: 1719595966396253589
+      Creado por_ Nombres en pixel art_80: -969427357344577846
+      Creado por_ Nombres en pixel art_81: 106581855680274472
+      Creado por_ Nombres en pixel art_82: -8097391509671284616
+      Creado por_ Nombres en pixel art_83: 5210129110290398737
+      Creado por_ Nombres en pixel art_84: 8485448456851705914
+      Creado por_ Nombres en pixel art_85: 7114913301599048497
+      Creado por_ Nombres en pixel art_86: 8444872269490235366
+      Creado por_ Nombres en pixel art_87: -2717933729206747535
+      Creado por_ Nombres en pixel art_88: 6057774086230565899
+      Creado por_ Nombres en pixel art_89: 3486535123181230930
+      Creado por_ Nombres en pixel art_9: -6312002701064640213
+      Creado por_ Nombres en pixel art_90: -1960758799395861471
+      Creado por_ Nombres en pixel art_91: -3393000863867451186
+      Creado por_ Nombres en pixel art_92: 4988696667276115347
+      Creado por_ Nombres en pixel art_93: -698006879323428212
+      Creado por_ Nombres en pixel art_94: 4133746163832779124
+      Creado por_ Nombres en pixel art_95: 4753200434816769488
+      Creado por_ Nombres en pixel art_96: 203187744709113750
+      Creado por_ Nombres en pixel art_97: 3993093963451433335
+      Creado por_ Nombres en pixel art_98: 1682728166013704449
+      Creado por_ Nombres en pixel art_99: 4685694102432262844
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,34 +1,33 @@
 
-
 using UnityEngine;
 
 public class SettingsMenuController : MonoBehaviour
 {
-    [Header("Panel de ajustes")]
-    public GameObject panelAjustes;
+    [Header("Settings Panel")]
+    public GameObject settingsPanel;
 
-    [Header("Panel de creditos")]
-    public GameObject panelCreditos;
+    [Header("Credits Panel")]
+    public GameObject creditsPanel;
 
-    // AJUSTES
-    public void AbrirAjustes()
+    // SETTINGS
+    public void OpenSettings()
     {
-        panelAjustes.SetActive(true);
+        settingsPanel.SetActive(true);
     }
 
-    public void CerrarAjustes()
+    public void CloseSettings()
     {
-        panelAjustes.SetActive(false);
+        settingsPanel.SetActive(false);
     }
 
-    // CREDITOS
-    public void AbrirCreditos()
+    // CREDITS
+    public void OpenCredits()
     {
-        panelCreditos.SetActive(true);
+        creditsPanel.SetActive(true);
     }
 
-    public void CerrarCreditos()
+    public void CloseCredits()
     {
-        panelCreditos.SetActive(false);
+        creditsPanel.SetActive(false);
     }
 }

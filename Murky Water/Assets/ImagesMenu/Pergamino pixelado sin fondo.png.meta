@@ -1,0 +1,522 @@
+fileFormatVersion: 2
+guid: 2c32f1a919b3444078890554319c444f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6952554375540675480
+    second: Pergamino pixelado sin fondo_0
+  - first:
+      213: 7796869944366461062
+    second: Pergamino pixelado sin fondo_1
+  - first:
+      213: -5265628455883399055
+    second: Pergamino pixelado sin fondo_2
+  - first:
+      213: 1739322511784775170
+    second: Pergamino pixelado sin fondo_3
+  - first:
+      213: -350276023453023961
+    second: Pergamino pixelado sin fondo_4
+  - first:
+      213: 1428788196884207679
+    second: Pergamino pixelado sin fondo_5
+  - first:
+      213: -5985497335371792541
+    second: Pergamino pixelado sin fondo_6
+  - first:
+      213: 2963939143617441020
+    second: Pergamino pixelado sin fondo_7
+  - first:
+      213: 167119594228503343
+    second: Pergamino pixelado sin fondo_8
+  - first:
+      213: 7568251030810854639
+    second: Pergamino pixelado sin fondo_9
+  - first:
+      213: -9078959330926968063
+    second: Pergamino pixelado sin fondo_10
+  - first:
+      213: -8740913912153050760
+    second: Pergamino pixelado sin fondo_11
+  - first:
+      213: 8005213148395655785
+    second: Pergamino pixelado sin fondo_12
+  - first:
+      213: 988797917281603779
+    second: Pergamino pixelado sin fondo_13
+  - first:
+      213: -7127960154273708230
+    second: Pergamino pixelado sin fondo_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pergamino pixelado sin fondo_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1774
+        height: 885
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86c6f44b1a0938f90800000000000000
+      internalID: -6952554375540675480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pergamino pixelado sin fondo_1
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 878
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 680f1e1a7eb043c60800000000000000
+      internalID: 7796869944366461062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pergamino pixelado sin fondo_2
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 872
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 170a1ef51dabce6b0800000000000000
+      internalID: -5265628455883399055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pergamino pixelado sin fondo_3
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 856
+        width: 42
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20e85c0fb90532810800000000000000
+      internalID: 1739322511784775170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pergamino pixelado sin fondo_4
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 854
+        width: 49
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7210fb000d1932bf0800000000000000
+      internalID: -350276023453023961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pergamino pixelado sin fondo_5
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 874
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f38dd868b4314d310800000000000000
+      internalID: 1428788196884207679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pergamino pixelado sin fondo_6
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 873
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36ffd11d2ed3feca0800000000000000
+      internalID: -5985497335371792541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pergamino pixelado sin fondo_7
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 853
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfc613f82f6022920800000000000000
+      internalID: 2963939143617441020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pergamino pixelado sin fondo_8
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 837
+        width: 56
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f235ff0b26ab15200800000000000000
+      internalID: 167119594228503343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pergamino pixelado sin fondo_9
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 854
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe40776d634d70960800000000000000
+      internalID: 7568251030810854639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pergamino pixelado sin fondo_10
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 852
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10341e5479e010280800000000000000
+      internalID: -9078959330926968063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pergamino pixelado sin fondo_11
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 854
+        width: 28
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 871f8d5bb1902b680800000000000000
+      internalID: -8740913912153050760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pergamino pixelado sin fondo_12
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 862
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 962d86de1fa381f60800000000000000
+      internalID: 8005213148395655785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pergamino pixelado sin fondo_13
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 860
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c05736877ae8bd00800000000000000
+      internalID: 988797917281603779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pergamino pixelado sin fondo_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 328
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3780675106641d90800000000000000
+      internalID: -7127960154273708230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pergamino pixelado sin fondo_0: -6952554375540675480
+      Pergamino pixelado sin fondo_1: 7796869944366461062
+      Pergamino pixelado sin fondo_10: -9078959330926968063
+      Pergamino pixelado sin fondo_11: -8740913912153050760
+      Pergamino pixelado sin fondo_12: 8005213148395655785
+      Pergamino pixelado sin fondo_13: 988797917281603779
+      Pergamino pixelado sin fondo_14: -7127960154273708230
+      Pergamino pixelado sin fondo_2: -5265628455883399055
+      Pergamino pixelado sin fondo_3: 1739322511784775170
+      Pergamino pixelado sin fondo_4: -350276023453023961
+      Pergamino pixelado sin fondo_5: 1428788196884207679
+      Pergamino pixelado sin fondo_6: -5985497335371792541
+      Pergamino pixelado sin fondo_7: 2963939143617441020
+      Pergamino pixelado sin fondo_8: 167119594228503343
+      Pergamino pixelado sin fondo_9: 7568251030810854639
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
