@@ -1,0 +1,496 @@
+fileFormatVersion: 2
+guid: 8dc467758729849d59531451da1a456c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8256134021602549455
+    second: AJUSTES Pixelados con Ornamento Dorado_0
+  - first:
+      213: 7873313200076235931
+    second: AJUSTES Pixelados con Ornamento Dorado_1
+  - first:
+      213: -2641882064890922071
+    second: AJUSTES Pixelados con Ornamento Dorado_2
+  - first:
+      213: -5882510049551581828
+    second: AJUSTES Pixelados con Ornamento Dorado_3
+  - first:
+      213: 3816726541948756758
+    second: AJUSTES Pixelados con Ornamento Dorado_4
+  - first:
+      213: 8552170668049671419
+    second: AJUSTES Pixelados con Ornamento Dorado_5
+  - first:
+      213: 8570509271400302012
+    second: AJUSTES Pixelados con Ornamento Dorado_6
+  - first:
+      213: -4267415075948832235
+    second: AJUSTES Pixelados con Ornamento Dorado_7
+  - first:
+      213: 830132127728289476
+    second: AJUSTES Pixelados con Ornamento Dorado_8
+  - first:
+      213: -551848819528176373
+    second: AJUSTES Pixelados con Ornamento Dorado_9
+  - first:
+      213: -1096776280792063024
+    second: AJUSTES Pixelados con Ornamento Dorado_10
+  - first:
+      213: 7841925399576173056
+    second: AJUSTES Pixelados con Ornamento Dorado_11
+  - first:
+      213: 691723893724926400
+    second: AJUSTES Pixelados con Ornamento Dorado_12
+  - first:
+      213: -4765965609028373416
+    second: AJUSTES Pixelados con Ornamento Dorado_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: AJUSTES Pixelados con Ornamento Dorado_0
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 19
+        width: 1906
+        height: 693
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 131ec58a9d15c6d80800000000000000
+      internalID: -8256134021602549455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AJUSTES Pixelados con Ornamento Dorado_1
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 651
+        width: 72
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9420ff04a0a34d60800000000000000
+      internalID: 7873313200076235931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AJUSTES Pixelados con Ornamento Dorado_2
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 644
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ab73bf5246265bd0800000000000000
+      internalID: -2641882064890922071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AJUSTES Pixelados con Ornamento Dorado_3
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 505
+        width: 47
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7dffccd6402d5ea0800000000000000
+      internalID: -5882510049551581828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AJUSTES Pixelados con Ornamento Dorado_4
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 550
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61329a9619cb7f430800000000000000
+      internalID: 3816726541948756758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AJUSTES Pixelados con Ornamento Dorado_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 417
+        width: 162
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf4ad9749e96fa670800000000000000
+      internalID: 8552170668049671419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AJUSTES Pixelados con Ornamento Dorado_6
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 491
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb5c10a16c090f670800000000000000
+      internalID: 8570509271400302012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AJUSTES Pixelados con Ornamento Dorado_7
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 364
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51a5ce0299817c4c0800000000000000
+      internalID: -4267415075948832235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AJUSTES Pixelados con Ornamento Dorado_8
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 103
+        width: 40
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c642ed95c8358b00800000000000000
+      internalID: 830132127728289476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AJUSTES Pixelados con Ornamento Dorado_9
+      rect:
+        serializedVersion: 2
+        x: 2035
+        y: 258
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0ded462c607758f0800000000000000
+      internalID: -551848819528176373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AJUSTES Pixelados con Ornamento Dorado_10
+      rect:
+        serializedVersion: 2
+        x: 2065
+        y: 130
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d3a05998c777c0f0800000000000000
+      internalID: -1096776280792063024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AJUSTES Pixelados con Ornamento Dorado_11
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 216
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00ad9d44a9d14dc60800000000000000
+      internalID: 7841925399576173056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AJUSTES Pixelados con Ornamento Dorado_12
+      rect:
+        serializedVersion: 2
+        x: 2083
+        y: 217
+        width: 40
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c1df18673f799900800000000000000
+      internalID: 691723893724926400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AJUSTES Pixelados con Ornamento Dorado_13
+      rect:
+        serializedVersion: 2
+        x: 2083
+        y: 129
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 854b22e9783ebddb0800000000000000
+      internalID: -4765965609028373416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      AJUSTES Pixelados con Ornamento Dorado_0: -8256134021602549455
+      AJUSTES Pixelados con Ornamento Dorado_1: 7873313200076235931
+      AJUSTES Pixelados con Ornamento Dorado_10: -1096776280792063024
+      AJUSTES Pixelados con Ornamento Dorado_11: 7841925399576173056
+      AJUSTES Pixelados con Ornamento Dorado_12: 691723893724926400
+      AJUSTES Pixelados con Ornamento Dorado_13: -4765965609028373416
+      AJUSTES Pixelados con Ornamento Dorado_2: -2641882064890922071
+      AJUSTES Pixelados con Ornamento Dorado_3: -5882510049551581828
+      AJUSTES Pixelados con Ornamento Dorado_4: 3816726541948756758
+      AJUSTES Pixelados con Ornamento Dorado_5: 8552170668049671419
+      AJUSTES Pixelados con Ornamento Dorado_6: 8570509271400302012
+      AJUSTES Pixelados con Ornamento Dorado_7: -4267415075948832235
+      AJUSTES Pixelados con Ornamento Dorado_8: 830132127728289476
+      AJUSTES Pixelados con Ornamento Dorado_9: -551848819528176373
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
