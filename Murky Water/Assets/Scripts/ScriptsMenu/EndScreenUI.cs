@@ -8,8 +8,6 @@ using UnityEngine.UI;
 ///  - Defeat: waits defeatDelaySeconds so the death animation can be seen, then shows the panel.
 ///  - Victory: waits victoryDelaySeconds, then shows the panel.
 ///  - Both panels are hidden at start and when a new run begins.
-/// Place this on an object that is ALWAYS active (e.g., the Canvas or a Managers object), and keep
-/// the panels outside the HUD container: HUDController hides the HUD as soon as the run ends.
 public class EndScreenUI : MonoBehaviour
 {
     [Header("Panels (scene objects, outside the HUD group)")]
@@ -29,6 +27,7 @@ public class EndScreenUI : MonoBehaviour
     [Tooltip("Shows the route progress reached. {0} is replaced by the percentage.")]
     [SerializeField] private TextMeshProUGUI defeatProgressText;
     [SerializeField] private string progressFormat = "Progreso: {0}%";
+    [SerializeField] private VictoryBackdropUI victoryBackdrop; // waits for the outro sequence
 
     private Coroutine showRoutine;
 
@@ -94,8 +93,10 @@ public class EndScreenUI : MonoBehaviour
     private void HandleRunCompleted()
     {
         StopShowRoutine();
-        showRoutine = StartCoroutine(ShowAfterDelay(victoryPanel, victoryDelaySeconds));
+        float delay = victoryBackdrop != null ? victoryBackdrop.TotalDuration : victoryDelaySeconds;
+        showRoutine = StartCoroutine(ShowAfterDelay(victoryPanel, delay));
     }
+
 
     // A new run (Countdown) or the menu: make sure no end panel stays on screen.
     private void HandleGameStateChanged(GameState state)

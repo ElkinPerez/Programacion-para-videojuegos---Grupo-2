@@ -14,6 +14,7 @@ public class GameManager : MonoBehaviour
     [Header("Flow")]
     [SerializeField, Min(0f)] private float countdownSeconds = 3f;
     [SerializeField] private string menuSceneName = "";
+    [SerializeField] private IntroScreenUI introScreen;
 
     private Coroutine countdownRoutine;
     private GameState currentState = GameState.Menu;
@@ -51,8 +52,11 @@ public class GameManager : MonoBehaviour
     {
         if (healthSystem == null && playerController != null) healthSystem = playerController.GetComponent<HealthSystem>();
         if (energySystem == null && playerController != null) energySystem = playerController.GetComponent<EnergySystem>();
-        //SetState(GameState.Menu);
-        StartRun();
+
+        if (introScreen != null && introScreen.WillPlay)
+            introScreen.Play(StartRun);
+        else
+            StartRun();
     }
 
     public void StartRun()
