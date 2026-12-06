@@ -3,8 +3,6 @@ using UnityEngine;
 /// Sounds of the predator: chase ambience, danger alert, bites and retreat.
 /// Only listens to GameEvents; it never moves or changes the predator.
 /// Place it on the predator, or on an empty object that is always active
-/// (if the predator gets disabled, this script would stop listening and its loops would cut off).
-///
 /// Audio sources (all assigned by hand, nothing is created automatically):
 ///  - Predator Source: the predator's own AudioSource. Bites, retreat and the danger alert play here,
 ///    so its Volume and mixer group apply.
@@ -56,6 +54,7 @@ public class PredatorAudioController : MonoBehaviour
         bool loopsShareSource = chaseLoop.Source != null && chaseLoop.Source == dangerLoop.Source;
         if (loopUsesPredatorSource || loopsShareSource)
             Debug.LogWarning("PredatorAudioController: every loop needs its own AudioSource, different from the predator's one-shot source.", this);
+        PreloadAll();
     }
 
     private void OnEnable()
@@ -90,6 +89,28 @@ public class PredatorAudioController : MonoBehaviour
         float dt = Time.unscaledDeltaTime;
         chaseLoop.Tick(dt);
         dangerLoop.Tick(dt);
+    }
+
+    // Loads every predator clip into memory now, so the first play during the chase never loads audio mid-game.
+    private void PreloadAll()
+    {
+        Preload(bite1);
+        Preload(bite2);
+        Preload(retreat);
+        Preload(dangerEntered);
+        Preload(chaseLoop.clip);
+        Preload(dangerLoop.clip);
+    }
+    private static void Preload(SfxEntry entry)
+    {
+        if (entry == null || !entry.HasClips) return;
+        foreach (AudioClip clip in entry.clips) Preload(clip);
+    }
+
+    private static void Preload(AudioClip clip)
+    {
+        if (clip != null && clip.loadState == AudioDataLoadState.Unloaded)
+            clip.LoadAudioData();
     }
 
     // Plays on the predator's own AudioSource (random pitch is applied to it).
