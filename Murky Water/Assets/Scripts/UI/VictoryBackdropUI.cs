@@ -2,7 +2,6 @@ using System;
 using System.Collections;
 using UnityEngine;
 
-/// One subtitle of the victory sequence.
 [Serializable]
 public class OutroLine
 {
@@ -12,7 +11,6 @@ public class OutroLine
 
 /// Fades in a full-screen image when the run is completed, then shows its subtitles one after another.
 /// The image never fades out: the victory panel is drawn on top of it.
-/// Place on an always-active object. Assign the image CanvasGroup; subtitles go as its children.
 public class VictoryBackdropUI : MonoBehaviour
 {
     [SerializeField] private CanvasGroup backdrop;

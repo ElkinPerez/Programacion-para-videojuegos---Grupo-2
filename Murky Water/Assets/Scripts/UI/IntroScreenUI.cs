@@ -3,7 +3,6 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-/// One entry of the intro sequence: a full-screen image with its text inside.
 [Serializable]
 public class IntroSlide
 {
@@ -14,8 +13,6 @@ public class IntroSlide
 
 /// One-time intro screen made of a sequence of slides. Plays them in order, fades out,
 /// then starts the run via callback.
-/// Place on the intro panel (CanvasGroup + opaque black background Image) and keep it active.
-/// Slides must be children of this panel; later slides go lower in the hierarchy (drawn on top).
 [RequireComponent(typeof(CanvasGroup))]
 public class IntroScreenUI : MonoBehaviour
 {
