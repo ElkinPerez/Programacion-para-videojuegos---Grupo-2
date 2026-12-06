@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PhaseConfig
   phaseNumber: 4
   phaseName: Critic_Zone
-  startProgress: 0.8
-  endProgress: 1
+  startProgress: 0.75
+  endProgress: 0.95
   energyDrainPercentPerSecond: 3
   predatorSpeed: 6.8
   obstaclesPerTwentyUnits: 4

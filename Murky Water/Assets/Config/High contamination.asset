@@ -15,7 +15,7 @@ MonoBehaviour:
   phaseNumber: 3
   phaseName: High_Contamination
   startProgress: 0.5
-  endProgress: 0.8
+  endProgress: 0.75
   energyDrainPercentPerSecond: 2.5
   predatorSpeed: 6.5
   obstaclesPerTwentyUnits: 3

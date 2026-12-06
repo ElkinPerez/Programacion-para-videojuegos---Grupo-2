@@ -1,6 +1,7 @@
 using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.InputSystem;
 
 /// Coordinates game states, countdown, defeat, victory, pause, and restart.
 public class GameManager : MonoBehaviour
@@ -15,6 +16,7 @@ public class GameManager : MonoBehaviour
     [SerializeField, Min(0f)] private float countdownSeconds = 3f;
     [SerializeField] private string menuSceneName = "";
     [SerializeField] private IntroScreenUI introScreen;
+    [SerializeField] private GameObject pausePanel;
 
     private Coroutine countdownRoutine;
     private GameState currentState = GameState.Menu;
@@ -23,6 +25,7 @@ public class GameManager : MonoBehaviour
 
     public GameState CurrentState => currentState;
     public float CurrentProgress => progress;
+    public float CountdownSeconds => countdownSeconds;
 
     private void Awake()
     {
@@ -33,9 +36,18 @@ public class GameManager : MonoBehaviour
             return;
         }
         Instance = this;
+        if (pausePanel != null) pausePanel.SetActive(false);
         Time.timeScale = 1f;
     }
 
+    private void Update()
+    {
+        // Escape toggles pause only while playing or paused.
+        if (Keyboard.current == null || !Keyboard.current.escapeKey.wasPressedThisFrame) return;
+
+        if (currentState == GameState.Playing) PauseRun();
+        else if (currentState == GameState.Paused) ResumeRun();
+    }
     private void OnEnable()
     {
         GameEvents.OnHealthChanged += HandleHealthChanged;
@@ -101,6 +113,7 @@ public class GameManager : MonoBehaviour
     public void GoToMenu()
     {
         Time.timeScale = 1f;
+        IntroScreenUI.ResetPlayed();
         if (!string.IsNullOrWhiteSpace(menuSceneName))
         {
             SceneManager.LoadScene(menuSceneName);
@@ -157,6 +170,7 @@ public class GameManager : MonoBehaviour
     private void SetState(GameState state)
     {
         currentState = state;
+        if (pausePanel != null) pausePanel.SetActive(state == GameState.Paused);
         GameEvents.RaiseGameStateChanged(state);
     }
 
